@@ -1,0 +1,1 @@
+console.log("Welcome to Priti's Portfolio Website!");
